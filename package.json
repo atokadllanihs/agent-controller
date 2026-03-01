@@ -1,0 +1,13 @@
+{
+  "name": "agent-controller",
+  "version": "1.0.0",
+  "description": "Controller-driven system for designing, building, validating, and deploying AI assistants",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js"
+  },
+  "license": "MIT"
+}
